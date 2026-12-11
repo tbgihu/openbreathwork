@@ -1,0 +1,6 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" dithering="none" />
+    <bitmap id="ActivityIcon" filename="activity_icon.png" dithering="none" scaleX="21%" scaleY="21%" scaleRelativeTo="screen" />
+    <bitmap id="PhoneOn" filename="phone_on.png" dithering="none" scaleX="8%" scaleY="8%" scaleRelativeTo="screen" />
+    <bitmap id="PhoneOff" filename="phone_off.png" dithering="none" scaleX="8%" scaleY="8%" scaleRelativeTo="screen" />
+</drawables>
