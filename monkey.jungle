@@ -1,0 +1,12 @@
+project.manifest = manifest.xml
+base.resourcePath = resources
+
+# Screens whose launcher icon is larger than 40 pixels; monochrome ones also get white phone icons.
+round-360x360.resourcePath = $(base.resourcePath);resources-large-icon
+round-390x390.resourcePath = $(base.resourcePath);resources-large-icon
+round-416x416.resourcePath = $(base.resourcePath);resources-large-icon
+round-454x454.resourcePath = $(base.resourcePath);resources-large-icon
+round-466x466.resourcePath = $(base.resourcePath);resources-large-icon
+rectangle-448x486.resourcePath = $(base.resourcePath);resources-large-icon
+semioctagon-166x166.resourcePath = $(base.resourcePath);resources-large-icon;resources-mono
+semioctagon-176x176.resourcePath = $(base.resourcePath);resources-large-icon;resources-mono

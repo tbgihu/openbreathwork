@@ -1,0 +1,23 @@
+<strings>
+    <string id="AppName">Open Breathwork</string>
+    <string id="ActivityName">Breathwork</string>
+
+    <!-- Data screen -->
+    <string id="LabelTimer">Timer</string>
+    <string id="LabelHr">Heart Rate</string>
+    <string id="LabelResp">Resp. Rate</string>
+    <string id="LabelStress">Stress</string>
+    <string id="LabelLap">Lap</string>
+    <string id="LabelLapTime">Lap Time</string>
+
+    <!-- Stop menu -->
+    <string id="MenuResume">Resume</string>
+    <string id="MenuSave">Save</string>
+    <string id="MenuDiscard">Discard</string>
+    <string id="ConfirmDiscard">Discard activity?</string>
+
+    <!-- Summary -->
+    <string id="SumTime">Time</string>
+    <string id="SumAvgHr">Avg HR</string>
+    <string id="SumStress">Stress</string>
+</strings>
