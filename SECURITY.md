@@ -1,8 +1,14 @@
 # Security
 
+## Reporting a vulnerability
+
 Please report a vulnerability privately through
 [GitHub's security advisories](https://github.com/tbgihu/openbreathwork/security/advisories/new), not in a public
 issue. Include what you found, how to reproduce it, and the version and watch you tested.
+
+## Supported versions
+
+Only the latest [release](https://github.com/tbgihu/openbreathwork/releases).
 
 ## What Open Breathwork can do
 
